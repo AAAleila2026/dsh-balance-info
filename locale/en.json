@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance and off-peak hours",
+    "description": "Shows the current peak or off-peak time window, the next switch time, and your DeepSeek account balance beside the account in the sidebar footer. The balance refreshes automatically every 30 seconds, and clicking the balance refreshes it immediately. More than one open DSH window can make its own balance request every 30 seconds; nothing is sent anywhere except the signed-in DSH Host. The balance is shown only while the sidebar is expanded and the account is signed in."
+  }
+}

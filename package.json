@@ -1,0 +1,56 @@
+{
+  "name": "dsh-balance-info",
+  "version": "1.0.3",
+  "description": "Shows the current DeepSeek peak/off-peak window and account balance beside the sidebar account.",
+  "license": "MIT",
+  "author": "AAAleila2026",
+  "homepage": "https://github.com/AAAleila2026/dsh-balance-info#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AAAleila2026/dsh-balance-info.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AAAleila2026/dsh-balance-info/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "balance",
+    "sidebar"
+  ],
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/plugin.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}
